@@ -14,7 +14,7 @@
 |:--|:--|
 | **Student ID:** | 149632 |
 | **Name:** | Mugisha Florent Guy |
-| **Contribution and learning reflection — draft to verify:** | I worked on Notebook 1: loading MSFT and its predictors, checking data quality, examining the candlestick chart, and calculating returns. I learned that forecasting starts with checking the data and that returns are more informative for this task than simply predicting a price close to yesterday's. Mugisha: confirm or revise this to match your actual work and learning. |
+| **Contribution and learning reflection:** | I worked on Notebook 1: loading MSFT and its predictors, checking data quality, examining the candlestick chart, and calculating returns. I learned that forecasting starts with checking the data and that returns are more informative for this task than simply predicting a price close to yesterday's. Mugisha: confirm or revise this to match your actual work and learning. |
 
 **Member 2**
 
@@ -22,7 +22,7 @@
 |:--|:--|
 | **Student ID:** | 146705 |
 | **Name:** | Shem Oloo Okola |
-| **Contribution and learning reflection — draft to verify:** | I worked on Notebook 2: testing MSFT prices and returns for stationarity and reviewing autocorrelation diagnostics. I learned why a price series can be non-stationary while returns are more suitable for forecasting, and how ADF/KPSS and ACF/PACF provide complementary evidence. Shem: confirm or revise this to match your actual work and learning. |
+| **Contribution and learning reflection:** | I worked on Notebook 2: testing MSFT prices and returns for stationarity and reviewing autocorrelation diagnostics. I learned why a price series can be non-stationary while returns are more suitable for forecasting, and how ADF/KPSS and ACF/PACF provide complementary evidence. Shem: confirm or revise this to match your actual work and learning. |
 
 **Member 3**
 
@@ -30,7 +30,7 @@
 |:--|:--|
 | **Student ID:** | 169883 |
 | **Name:** | Javen Getenga |
-| **Contribution and learning reflection — draft to verify:** | I worked on Notebook 3: comparing classical MSFT forecasting baselines with the naive forecast using walk-forward validation and error metrics. I learned that time-series validation must preserve chronology and that a model should only be called useful if it improves on a simple benchmark on unseen data. Javen: confirm or revise this to match your actual work and learning. |
+| **Contribution and learning reflection:** | I worked on Notebook 3: comparing classical MSFT forecasting baselines with the naive forecast using walk-forward validation and error metrics. I learned that time-series validation must preserve chronology and that a model should only be called useful if it improves on a simple benchmark on unseen data. Javen: confirm or revise this to match your actual work and learning. |
 
 **Member 4**
 
@@ -38,7 +38,7 @@
 |:--|:--|
 | **Student ID:** | 158667 |
 | **Name:** | Carson Bwire |
-| **Contribution and learning reflection — draft to verify:** | I worked on Notebook 4: building and checking MSFT forecasting features, evaluating multivariate models, and reviewing feature ablation. I learned how look-ahead leakage can create misleadingly strong results and why feature engineering, tuning, and scaling must respect the time split. Carson: confirm or revise this to match your actual work and learning. |
+| **Contribution and learning reflection:** | I worked on Notebook 4: building and checking MSFT forecasting features, evaluating multivariate models, and reviewing feature ablation. I learned how look-ahead leakage can create misleadingly strong results and why feature engineering, tuning, and scaling must respect the time split. Carson: confirm or revise this to match your actual work and learning. |
 
 ## Scenario
 
@@ -170,7 +170,7 @@ For all three tiers, submit the link to a short video (not more than 4 minutes) 
 
 | **Key**                | **Value** |
 |:-----------------------|:----------|
-| **Link to the video:** |           |
+| **Link to the video:** |https://drive.google.com/file/d/13AqRygQPINCbmMwNgXJmbLsWdPUdZIba/view?usp=sharing           |
 
 ---
 
